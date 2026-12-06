@@ -1,0 +1,7 @@
+# Local engine (no JVM required) — enough to run the demo end-to-end:
+pandas>=2.0
+deltalake>=0.17
+pyarrow>=14.0
+# Spark engine (also requires a Java 11/17 runtime on the machine):
+pyspark>=3.5
+delta-spark>=3.2
